@@ -20,7 +20,7 @@ function Navbar() {
           <div className="items">Filter By {'->'}</div>
           <div className="items">No Filter</div>
           <div className="items">Mobiles</div>
-          <div className="items">Laptops</div>
+          <div className="items">Laptops Series</div>
           <div className="items">Tablets</div>
           <div className="items">{'=>'}29999</div>
           <div className="items">{'=>'}49999</div>
@@ -32,3 +32,4 @@ function Navbar() {
   );
 }
 export default Navbar;
+
